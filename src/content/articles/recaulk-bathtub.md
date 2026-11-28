@@ -77,7 +77,7 @@ This matters more than people expect, because the wrong product fails quickly in
 
 **Choose 100% silicone for the tub.** It's harder to apply smoothly than acrylic, but it's the only common product that holds up to daily water exposure.
 
-**The tube tells you which standard it meets, and that is a better guide than the front label.** Elastomeric sealants are specified under **ASTM C920**, which classifies them by joint movement capability: Class 12.5, 25, 35, 50, and 100/50, where the number is the percentage of the joint width the cured bead can move in each direction. A tube marked C920 Class 25 is rated to stretch and compress by a quarter of the joint width; Class 50, by half.
+**The tube tells you which standard it meets, and that is a better guide than the front label.** Elastomeric sealants are specified under **ASTM C920**, which classifies them by joint movement capability: Class 12.5, 25, 35, 50, and 100/50, where the number is the percentage of the joint width the cured bead can move in each direction. A tube marked C920 Class 25 is rated to stretch and compress by a quarter of the joint width; Class 50, by half. For the full set of type, grade, class, and use codes and how they map to a real joint, see the [ASTM C920 sealant classes explained](/fix-it/home-repair/caulk-sealant-astm-c920-classes/).
 
 Latex and siliconized-acrylic sealants live under a **separate standard, ASTM C834**, which grades them by type and low-temperature flexibility and defines **no movement class at all**. So a tube marked only C834 makes no claim about accommodating movement — and a tub-to-wall joint is nothing but movement. Look for the C920 line printed on the tube, next to the type (S), grade (NS), and class.
 

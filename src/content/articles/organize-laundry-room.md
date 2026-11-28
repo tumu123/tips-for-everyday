@@ -112,6 +112,8 @@ Placement rules that matter more than the hardware:
 
 Layout decides whether drying is a station or an improvisation. For load size, spacing, and the dehumidifier that makes it work, see [the drying station the room needs](/organize/laundry/indoor-drying-rack-setup/).
 
+Placement has one more consequence that belongs at design time: how far the dryer sits from the exterior wall. Every foot of duct and every elbow is charged against the code's exhaust-length budget, so a closet against an outside wall is not just convenient — it is the difference between a compliant short run and one that needs a booster. The [dryer vent length and elbow reduction chart](/fix-it/appliances/dryer-vent-length-limits-chart/) gives the exact figures.
+
 ## Step 6: Build a folding surface at the right height
 
 Folding standing up is comfortable at 36 to 40 inches from the floor, which is roughly counter height. Folding on a bed or a table works but requires carrying the load somewhere else and bringing it back — the doubling-back problem again.

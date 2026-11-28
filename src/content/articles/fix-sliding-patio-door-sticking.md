@@ -157,7 +157,7 @@ Sliding door repairs stop being a hardware job the moment the glass is involved 
 
 **Look for the permanent label before you accept the panel.** The standard requires that glazing be permanently labeled in a way that stays legible and visible after installation (§ 1201.2(a)(22), § 1201.5). In practice that is the small etched or sandblasted mark in a corner of the glass. If a replacement pane arrives with no mark, that is the whole conversation — a tempered or laminated unit will be marked, and an unmarked pane in a door is the exact hazard the rule exists to prevent.
 
-**Why it matters practically:** annealed glass breaks into large sharp shards; tempered glass breaks into small granules; laminated glass holds together in the frame on a broken interlayer. A patio door is a surface people walk into and lean on, which is why it is regulated rather than left to preference. If a roller job turns into a glass job, treat the marking as the specification and match the old pane physically, the way you would match a roller.
+**Why it matters practically:** annealed glass breaks into large sharp shards; tempered glass breaks into small granules; laminated glass holds together in the frame on a broken interlayer. A patio door is a surface people walk into and lean on, which is why it is regulated rather than left to preference. If a roller job turns into a glass job, treat the marking as the specification and match the old pane physically, the way you would match a roller. For the full breakdown of both categories, the 9-square-foot threshold, and the permanent-label rule, see the [safety glass requirements under 16 CFR 1201](/fix-it/home-repair/safety-glass-1201-requirements/).
 
 ## Why the Cheapest Fix Comes First
 

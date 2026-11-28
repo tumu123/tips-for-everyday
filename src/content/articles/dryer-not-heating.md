@@ -72,7 +72,7 @@ Disconnect the dryer from the wall and pull it out. Then check four things in or
 
 **How often:** lint filter every load, vent hose and exterior hood annually, full duct cleaning every 2–3 years depending on volume.
 
-> If the vent run is long, has multiple elbows, or you cannot reach the far end, a vent cleaning kit with a flexible brush on a drill is the practical approach. If the run is inaccessible, an HVAC or dryer vent service will clean it for a modest fee — considerably less than a fire.
+> If the vent run is long, has multiple elbows, or you cannot reach the far end, a vent cleaning kit with a flexible brush on a drill is the practical approach. If the run is inaccessible, an HVAC or dryer vent service will clean it for a modest fee — considerably less than a fire. A long run with several elbows is also worth checking against the [dryer vent length and elbow reduction chart](/fix-it/appliances/dryer-vent-length-limits-chart/), since an over-length duct both slows drying and raises the overheating risk behind this symptom.
 
 ---
 

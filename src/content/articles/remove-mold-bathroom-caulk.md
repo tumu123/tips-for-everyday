@@ -159,7 +159,7 @@ If replacement is indicated, this is a straightforward job.
 1. **Remove the old caulk completely.** Use a caulk removal tool, a utility knife, and a plastic scraper. Remove **every trace** — new caulk will not bond to old caulk and the failure will repeat.
 2. **Clean the surfaces** with rubbing alcohol to remove residue and ensure adhesion.
 3. **Kill remaining mold on the substrate** with a bleach solution, then let it **dry completely**. Caulking a wet surface traps moisture and guarantees mold growth.
-4. **Choose the right caulk.** For wet areas, use **100% silicone** labeled for kitchen and bath, or a siliconized acrylic if you need to paint over it. Avoid "painter's caulk" for wet areas — it is not waterproof.
+4. **Choose the right caulk.** For wet areas, use **100% silicone** labeled for kitchen and bath, or a siliconized acrylic if you need to paint over it. Avoid "painter's caulk" for wet areas — it is not waterproof. The designation block on the tube (type, grade, class, use) is a better guide than the front label; the [ASTM C920 sealant classes explained](/fix-it/home-repair/caulk-sealant-astm-c920-classes/) decodes what each code means for a moving, wet joint.
 5. **Look for mold-resistant formulations**, typically containing a mildewcide.
 6. **Apply at a consistent angle** with a caulk gun, smoothing with a caulk tool or a wet finger.
 7. **Let it cure fully** per the label — usually 24 hours before water exposure.

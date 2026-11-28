@@ -167,6 +167,8 @@ Wood absorbs moisture and expands. A window that works fine in winter may bind i
 
 **Operate every window seasonally.** This is the single most effective preventive measure. Windows that sit for years develop paint seals, corrosion, and seized hardware — all of which a two-minute opening would have prevented.
 
+If freeing a stuck sash turns into a glazing question — a cracked pane or a panel you need replaced — note that safety glazing in doors, showers, and patio-style sliders is regulated separately from ordinary wall windows. The [safety glass requirements under 16 CFR 1201](/fix-it/home-repair/safety-glass-1201-requirements/) explain which products fall into each impact category and which windows are outside the federal rule.
+
 **Clear the weep holes.** Small slots or holes at the bottom exterior of the frame let water escape. When they clog with paint or debris, water sits in the frame and causes rot — which eventually jams the window permanently.
 
 ---
