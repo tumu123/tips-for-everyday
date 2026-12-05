@@ -77,6 +77,8 @@ Now the same geometry with smooth 6-inch-radius fittings:
 
 Same path, same dryer, two different verdicts. The fitting choice, not the route length, decided it.
 
+For your own measurements rather than a worked example, see the [dryer vent length calculator](/fix-it/appliances/dryer-vent-length-calculator/).
+
 ## The rules that surround the length number
 
 Length is only one of several requirements in M1502. A duct can be the right length and still fail inspection. The related clauses matter because they are what make the length limit work in practice:

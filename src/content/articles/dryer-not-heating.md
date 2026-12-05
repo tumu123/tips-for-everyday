@@ -162,6 +162,8 @@ If the vent was restricted and the thermal fuse blew, both need attention. But t
 
 **How to test airflow properly:** disconnect the vent from the back of the dryer, run the dryer on air-only for five minutes, and feel the output. Then reconnect and feel the exterior hood. A large difference between the two means the duct is restricted.
 
+If the duct turns out to be long or heavily bent, see the [dryer vent length calculator](/fix-it/appliances/dryer-vent-length-calculator/) for the equivalent-length arithmetic against the 35-foot budget.
+
 **Why this is worth the effort:** dryer fires are almost always caused by lint accumulating near the heat source and igniting, and a restricted vent is what causes lint to accumulate there. Cleaning the vent once a year and cleaning the exterior hood is the entire prevention. It is also the one item on the [fall maintenance checklist](/seasonal/seasons/fall-maintenance-checklist-homeowners/) that most homeowners skip.
 
 ---

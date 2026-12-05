@@ -57,6 +57,18 @@ for (const f of fs.existsSync(ART_DIR) ? fs.readdirSync(ART_DIR) : []) {
   if (!newestDate || iso > newestDate) newestDate = iso;
 }
 
+/**
+ * 非文章页（工具页）手动登记。
+ * 工具页不在 content collection 里，不登记的话 lastmodFor 会沿最长前缀
+ * 命中父级子栏目，sitemap 上就会把一个新页面标成一个月前更新——等于谎报。
+ */
+const EXTRA_PAGE_DATES = {
+  '/fix-it/appliances/dryer-vent-length-calculator/': '2026-12-05',
+};
+for (const [p, d] of Object.entries(EXTRA_PAGE_DATES)) {
+  pageDates.set(p, new Date(`${d}T00:00:00Z`).toISOString());
+}
+
 /** 最长前缀匹配：文章页命中自己，栏目页命中栏目，其余退回全站最新 */
 function lastmodFor(url) {
   let p;

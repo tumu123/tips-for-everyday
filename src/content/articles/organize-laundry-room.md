@@ -176,6 +176,8 @@ The 2021 International Residential Code sets the rules in Section M1502:
 
 **How to check your own room before you rearrange it:** count the elbows between the dryer and the outside cap, multiply by the equivalent lengths above, add the straight runs, and compare to 35 feet. If you exceed it, the code requires a permanent label near the connection stating the actual equivalent length (M1502.4.7) — which tells you the installer knew, and that the appliance is working against a handicap you inherited.
 
+For the arithmetic without the worksheet, see the [dryer vent length calculator](/fix-it/appliances/dryer-vent-length-calculator/).
+
 This is also why the dryer belongs on the outside wall if there is any choice at all. Every foot of straight run and every elbow you avoid buys back budget that you will otherwise spend on a longer monthly lint routine.
 
 ---

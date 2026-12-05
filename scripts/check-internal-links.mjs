@@ -79,6 +79,29 @@ for (const [slug, a] of articles) urlToSlug.set(a.url, slug);
 const titleToSlug = new Map();
 for (const [slug, a] of articles) titleToSlug.set(a.title, slug);
 
+/**
+ * 非文章内页（工具页、法务页等）从 src/pages 反推路由。
+ * 原先只有一张手写的法务页白名单，于是每新增一个静态内页
+ * （2026-12-05 的干衣机排风计算器就是第一例）都会在这里被判成坏链。
+ * 动态路由（含 [ ]）无法静态判定，跳过。
+ */
+const STATIC_PAGES = new Set();
+(function walkPages(dir) {
+  for (const f of fs.readdirSync(dir)) {
+    const p = path.join(dir, f);
+    if (fs.statSync(p).isDirectory()) {
+      walkPages(p);
+      continue;
+    }
+    if (!f.endsWith('.astro') || /[\[\]]/.test(f)) continue;
+    const rel = path.relative(path.join(ROOT, 'src/pages'), p).replace(/\\/g, '/');
+    let route = '/' + rel.replace(/\.astro$/, '');
+    route = route.replace(/\/index$/, '/');
+    if (!route.endsWith('/')) route += '/';
+    STATIC_PAGES.add(route);
+  }
+})(path.join(ROOT, 'src/pages'));
+
 console.log(`Articles indexed: ${articles.size}`);
 
 let errors = 0;
@@ -103,8 +126,8 @@ for (const [slug, a] of articles) {
     const url = m[1];
     bodyLinks++;
     if (urlToSlug.has(url)) continue;
-    // allow non-article routes
-    if (/^\/(about|contact|privacy-policy|terms|editorial-policy)\/$/.test(url)) continue;
+    // allow non-article routes (静态内页从 src/pages 反推，法务页已包含在内)
+    if (STATIC_PAGES.has(url)) continue;
     console.log(`[BROKEN LINK] ${a.file}: ${url}`);
     errors++;
   }
