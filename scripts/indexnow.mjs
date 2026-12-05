@@ -38,7 +38,9 @@ function normalize(p) {
     console.error(`✗ 无法识别路由段: ${p}`);
     process.exit(1);
   }
-  return '/' + segs.slice(i).join('/') + (s.endsWith('/') ? '/' : '');
+  // 站点是 trailingSlash: 'always'，canonical 一律带尾斜杠。
+  // 推不带斜杠的地址等于让 IndexNow 记一个 301 跳转源，规范地址一直没被推过。
+  return '/' + segs.slice(i).join('/') + '/';
 }
 
 const urlList = paths.map((p) => `https://${HOST}${normalize(p)}`);
