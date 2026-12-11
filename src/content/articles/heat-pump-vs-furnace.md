@@ -1,6 +1,6 @@
 ---
 title: "Heat Pump vs Furnace: The Choice That Actually Matters"
-description: "Compare cost per million BTU, not efficiency ratings. How climate, electricity price, and aux heat decide whether a heat pump beats a gas furnace in your house."
+description: "Compare cost per million BTU, not efficiency ratings. How climate, power price, and aux heat decide whether a heat pump beats a gas furnace in your house."
 primaryKeyword: "heat pump vs furnace"
 secondaryKeywords:
   - "cost per million btu heating"

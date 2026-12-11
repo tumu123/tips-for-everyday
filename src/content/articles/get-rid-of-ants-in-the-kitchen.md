@@ -1,6 +1,6 @@
 ---
 title: "How to Get Rid of Ants in the Kitchen Without Fogging the House"
-description: "Spraying a trail kills the scouts and splits the colony. Ants are beaten with the right bait at the right concentration — and the species decides which bait that is."
+description: "Spraying a trail kills the scouts and splits the colony. Ants are beaten with the right bait at the right strength, and the species decides which bait."
 primaryKeyword: "how to get rid of ants in the kitchen"
 secondaryKeywords:
   - "ant bait vs spray"

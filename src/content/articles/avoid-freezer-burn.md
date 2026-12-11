@@ -1,6 +1,6 @@
 ---
 title: "How to Freeze Food Without Freezer Burn"
-description: "Freezer burn is sublimation, not spoilage. Packaging, portion size, and temperature stability together decide whether six-month-old food tastes fresh or like cardboard."
+description: "Freezer burn is sublimation, not spoilage. Packaging, portion size, and temperature stability decide whether six-month food tastes fresh or like cardboard."
 primaryKeyword: "avoid freezer burn"
 secondaryKeywords:
   - "why does freezer burn happen"

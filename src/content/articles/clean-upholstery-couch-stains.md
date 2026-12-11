@@ -1,6 +1,6 @@
 ---
 title: "How to Clean a Couch Without Making the Stain Worse"
-description: "The cleaning code on the tag decides whether water is allowed. Here is how to read W, S, WS and X, why over-wetting ruins more couches than stains do, and how to dry properly."
+description: "The tag code decides whether water is allowed. How to read W, S, WS and X, why over-wetting ruins more couches than stains do, and how to dry properly."
 primaryKeyword: "clean upholstery couch stains"
 secondaryKeywords:
   - "upholstery cleaning codes W S WS X"

@@ -1,6 +1,6 @@
 ---
 title: "How to Pack and Unpack a Move So You Can Find Things"
-description: "Most moving advice is about protecting furniture. This is about the other problem: a hundred identical boxes and no way to find the kettle on the first night."
+description: "Most moving advice is about protecting furniture. This is about the other problem: a hundred identical boxes and no way to find the kettle on night one."
 primaryKeyword: "how to pack for a move"
 secondaryKeywords:
   - "moving box labeling system"

@@ -1,6 +1,6 @@
 ---
 title: "How to Clean Up After a Holiday Party Fast"
-description: "Most party cleanup is slow because of dried-on food and stains left overnight. Here is the order that gets it done in under an hour — and what must happen tonight."
+description: "Most party cleanup is slow because of dried-on food and overnight stains. Here is the order that finishes it in an hour — and what must happen tonight."
 primaryKeyword: "clean up after party fast"
 secondaryKeywords:
   - "how to clean up after a holiday party"

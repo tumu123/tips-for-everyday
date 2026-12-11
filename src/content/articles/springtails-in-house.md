@@ -1,6 +1,6 @@
 ---
 title: "Springtails: Tiny Jumping Bugs That Are Telling You Where the Water Is"
-description: "They are not fleas, they bite nothing, and they die within hours in dry air. A springtail population is a moisture gauge for one specific spot in your house."
+description: "They are not fleas, they bite nothing, and they die within hours in dry air. A springtail population is a moisture gauge for one exact spot in your house."
 primaryKeyword: "springtails in house"
 secondaryKeywords:
   - "tiny jumping bugs in bathroom"

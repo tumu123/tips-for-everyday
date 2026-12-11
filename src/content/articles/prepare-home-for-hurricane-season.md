@@ -1,6 +1,6 @@
 ---
 title: "How to Prepare Your Home for Hurricane Season"
-description: "Wind and water do different damage, and the fixes are different. Secure the openings first, understand your flood zone, and decide evacuation before you need to."
+description: "Wind and water do different damage, and the fixes differ. Secure the openings first, know your flood zone, and decide on evacuation before you need to."
 primaryKeyword: "how to prepare your home for hurricane season"
 secondaryKeywords:
   - "hurricane preparedness checklist"

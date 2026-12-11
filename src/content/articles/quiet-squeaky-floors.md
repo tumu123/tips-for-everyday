@@ -1,6 +1,6 @@
 ---
 title: "How to Fix a Squeaky Floorboard (Without Pulling Up Boards)"
-description: "Squeaky floorboards come from movement between wood, subfloor, and fasteners. Here is how to fix a squeaky floor from above, through carpet or hardwood, or from below."
+description: "Squeaky floors come from movement between wood, subfloor, and fasteners. Here is how to fix a squeaky floor from above, through carpet or wood, or below."
 primaryKeyword: "how to fix a squeaky floorboard"
 secondaryKeywords:
   - "how to fix squeaky hardwood floors"

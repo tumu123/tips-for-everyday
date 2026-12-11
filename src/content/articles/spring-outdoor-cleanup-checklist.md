@@ -1,6 +1,6 @@
 ---
 title: "Spring Outdoor Cleanup: What to Do First"
-description: "The order is the whole job. Fix drainage before you wash anything, inspect before you plant, and you do the work once instead of washing the same wall twice."
+description: "The order is the whole job. Fix drainage before you wash anything, inspect before you plant, and you do the work once instead of washing a wall twice."
 primaryKeyword: "spring outdoor cleanup checklist"
 secondaryKeywords:
   - "spring yard cleanup order"

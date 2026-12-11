@@ -1,6 +1,6 @@
 ---
 title: "Mouse-Proofing Before Winter: The Gap-by-Gap Walkthrough"
-description: "A mouse needs a quarter inch. This is a room-by-room, gap-by-gap route around a house in the order the work is done, with the materials that actually stop teeth."
+description: "A mouse needs a quarter inch. This is a room-by-room, gap-by-gap route around a house in the order the work happens, with the materials that stop teeth."
 primaryKeyword: "how to mouse proof a house"
 secondaryKeywords:
   - "mouse proofing before winter"

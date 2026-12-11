@@ -1,6 +1,6 @@
 ---
 title: "How to Clean Baseboards Fast (and Why Order Matters)"
-description: "Baseboards collect everything the room drops, and mopping pushes it back. Here is the sequence that avoids doing the work twice, plus the black stripes nobody explains."
+description: "Baseboards collect what the room drops, and mopping pushes it back. Here is the order that avoids doing it twice, plus the black stripes nobody explains."
 primaryKeyword: "clean baseboards fast"
 secondaryKeywords:
   - "how to clean baseboards without kneeling"

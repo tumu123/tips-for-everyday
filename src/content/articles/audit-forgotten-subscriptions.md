@@ -1,6 +1,6 @@
 ---
 title: "How to Audit Subscriptions You Forgot You Had"
-description: "A subscription audit is a bank-statement exercise, not a memory exercise. How to find every recurring charge in one sitting, price the annual ones, and cancel cleanly."
+description: "A subscription audit is a bank-statement exercise, not memory. How to find every recurring charge in one sitting, price the annual ones and cancel cleanly."
 primaryKeyword: "audit subscriptions"
 secondaryKeywords:
   - "find forgotten subscriptions"

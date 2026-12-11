@@ -1,6 +1,6 @@
 ---
 title: "What It Actually Costs to Hire Out vs Do It Yourself"
-description: "Divide the saved labor by the hours it takes. That effective hourly rate, not the sticker price, is the real comparison — plus the hidden costs on both sides."
+description: "Divide the saved labor by the hours it takes. That effective rate, not the sticker price, is the real comparison — plus the hidden costs on both sides."
 primaryKeyword: "hire out vs diy cost"
 secondaryKeywords:
   - "is it cheaper to do it yourself"

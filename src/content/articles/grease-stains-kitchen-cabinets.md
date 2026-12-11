@@ -1,6 +1,6 @@
 ---
 title: "How to Get Rid of Grease Stains on Kitchen Cabinets"
-description: "Grease on kitchen cabinets is a polymerized film, not a simple spill. Here is the degreaser method that removes it without stripping the finish, step by step."
+description: "Grease on kitchen cabinets is a polymerized film, not a spill. Here is the degreaser method that lifts it off without stripping the finish, step by step."
 primaryKeyword: "grease stains kitchen cabinets"
 secondaryKeywords:
   - "how to clean grease off cabinets"

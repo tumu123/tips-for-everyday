@@ -1,6 +1,6 @@
 ---
 title: "How to Remove Hard Water Stains from Glass Shower Doors"
-description: "Hard water stains won't come off with glass cleaner. Here's the vinegar and baking soda method that removes mineral deposits from shower doors, step by step."
+description: "Hard water stains won't come off with glass cleaner. Here is the vinegar and baking soda method that strips mineral deposits off shower doors step by step."
 primaryKeyword: "hard water stains shower door"
 secondaryKeywords:
   - "remove hard water stains from glass"

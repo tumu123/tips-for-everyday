@@ -1,6 +1,6 @@
 ---
 title: "How to Keep Your Water Heater Running Longer"
-description: "A water heater is one of the most expensive appliances to replace. Here is the annual maintenance that adds years to its life — and the warning signs that mean replace it now."
+description: "A water heater is one of the costliest appliances to replace. Here is the annual upkeep that adds years to its life, and the signs that mean replace it."
 primaryKeyword: "water heater maintenance"
 secondaryKeywords:
   - "how to flush a water heater"

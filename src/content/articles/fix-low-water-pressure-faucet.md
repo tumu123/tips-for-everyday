@@ -1,6 +1,6 @@
 ---
 title: "How to Fix Low Water Pressure at One Faucet"
-description: "Weak flow at a single faucet is almost never a pressure problem. Here is the three-level test that finds where the restriction actually is, in about ten minutes."
+description: "Weak flow at a single faucet is almost never a pressure problem. Here is the three-level test that finds where the restriction is, in about ten minutes."
 primaryKeyword: "low water pressure one faucet"
 secondaryKeywords:
   - "faucet aerator clogged"

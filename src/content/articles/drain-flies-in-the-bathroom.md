@@ -1,6 +1,6 @@
 ---
 title: "Drain Flies Are Not Fruit Flies: Where They Really Come From"
-description: "The moth-like flies on your bathroom wall hatched inside the pipe, not outside it. Here is how to tell them from fruit flies and why pouring water down the drain never ends them."
+description: "The flies on your bathroom wall hatched inside the pipe. Here is how to tell them from fruit flies and why pouring water down the drain never ends them."
 primaryKeyword: "drain flies in bathroom"
 secondaryKeywords:
   - "how to get rid of drain flies"

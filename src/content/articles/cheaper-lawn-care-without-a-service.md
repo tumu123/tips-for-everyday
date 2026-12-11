@@ -1,6 +1,6 @@
 ---
 title: "How to Have a Decent Lawn Without Paying for a Service"
-description: "Lawn services sell frequency, not expertise. Here is what actually determines how a lawn looks: mowing height, watering depth, autumn seeding — and what to stop paying for."
+description: "Lawn services sell frequency, not expertise. What determines a lawn's look: mowing height, watering depth, autumn seeding — and what to stop paying for."
 primaryKeyword: "cheap lawn care without service"
 secondaryKeywords:
   - "lawn care DIY save money"

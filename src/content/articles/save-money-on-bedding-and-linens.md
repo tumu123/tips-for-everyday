@@ -1,6 +1,6 @@
 ---
 title: "How to Spend Less on Bedding and Linens Over Time"
-description: "Thread count is largely a marketing number. What determines cost is how many wash cycles a set survives, and rotating three sets costs less per year than owning one good one."
+description: "Thread count is mostly marketing. What matters is how many washes a set survives, and rotating three sets costs less per year than owning one good one."
 primaryKeyword: "save money on bedding"
 secondaryKeywords:
   - "thread count myth"

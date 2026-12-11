@@ -1,6 +1,6 @@
 ---
 title: "How to Wash Produce Properly (and What Doesn't Work)"
-description: "Washing produce is about removing soil and microbes, not sterilizing it. Thirty seconds of running water and friction beats any vinegar or salt soak, and timing matters more than technique."
+description: "Washing produce removes soil and microbes, not everything. Thirty seconds of running water and friction beats any vinegar soak, and timing beats technique."
 primaryKeyword: "how to wash fruits and vegetables"
 secondaryKeywords:
   - "baking soda wash for produce"

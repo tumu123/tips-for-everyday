@@ -1,6 +1,6 @@
 ---
 title: "Rats Around the Compost and the Bird Feeder: Cut the Food, Not the Hole"
-description: "Sealing the house closes the door. It does not reduce the number of rats in the yard. Here is how to remove the two outdoor food subsidies that keep the pressure on all winter."
+description: "Sealing the house closes the door. It doesn't cut the rats in the yard. Here is how to remove the two outdoor food sources keeping rats coming all winter."
 primaryKeyword: "rats around compost and bird feeders"
 secondaryKeywords:
   - "rats in backyard compost bin"

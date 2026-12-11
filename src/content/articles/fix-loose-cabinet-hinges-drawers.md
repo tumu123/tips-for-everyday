@@ -1,6 +1,6 @@
 ---
 title: "How to Fix Loose Cabinet Hinges and Sticky Drawers"
-description: "A sagging cabinet door is almost always a fastener problem, not a hinge problem. Here is how to tell which of the three failure modes you have, and how to fix each so it stays fixed."
+description: "A sagging cabinet door is usually a fastener problem. Here is how to tell which of three failure modes you have, and how to fix each so it stays fixed."
 primaryKeyword: "fix loose cabinet hinge"
 secondaryKeywords:
   - "cabinet door sagging fix"

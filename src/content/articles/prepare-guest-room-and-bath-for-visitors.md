@@ -1,6 +1,6 @@
 ---
 title: "Beyond the Guest Room: What Guests Actually Notice"
-description: "Guests do not remember the bedding. They remember where to put a wet towel, whether they could find a light at 3 a.m., and whether the bathroom ran out of paper."
+description: "Guests do not remember the bedding. They remember where to put a wet towel, whether they found a light at 3 a.m., and if the bathroom ran out of paper."
 primaryKeyword: "how to prepare for house guests"
 secondaryKeywords:
   - "guest bathroom essentials"

@@ -1,6 +1,6 @@
 ---
 title: "How to Prevent Freezer Burn on Meat"
-description: "Meat fails in the freezer in two ways: surface dehydration and fat oxidation. Flat packing, vacuum sealing, and the right thaw keep six-month-old cuts tasting fresh."
+description: "Meat fails in the freezer two ways: dehydration and fat oxidation. Flat packing, vacuum sealing, and the right thaw keep six-month cuts tasting fresh."
 primaryKeyword: "prevent freezer burn on meat"
 secondaryKeywords:
   - "how long can you freeze meat"

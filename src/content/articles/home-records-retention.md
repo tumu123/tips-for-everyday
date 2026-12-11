@@ -1,6 +1,6 @@
 ---
 title: "Which Home Records to Keep (and for How Long)"
-description: "Most paper is kept far too long and the few documents that actually matter are lost. A retention table, the capital-improvement folder, and what must stay on paper."
+description: "Most paper is kept far too long and the few documents that matter are lost. A retention table, the capital-improvement folder, and what must stay on paper."
 primaryKeyword: "how long to keep home records"
 secondaryKeywords:
   - "what documents to keep for a house"

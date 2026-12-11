@@ -1,6 +1,6 @@
 ---
 title: "How to Thaw Food Safely (and Faster Than You Think)"
-description: "Countertop thawing is the one method that is never safe. Here are the three approved methods, ranked by speed, and the refreezing rule most people get wrong."
+description: "Countertop thawing is the one method that is never safe. Here are the three approved ways, ranked by speed, and the refreezing rule most people get wrong."
 primaryKeyword: "thaw food safely"
 secondaryKeywords:
   - "can you refreeze thawed food"

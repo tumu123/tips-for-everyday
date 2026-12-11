@@ -1,6 +1,6 @@
 ---
 title: "How to Remove Coffee Stains from Mugs and Carpet"
-description: "Coffee stains are tannin, not grease — so vinegar doesn't work. Here's the baking soda method for mugs and the oxygen cleaner method for carpet, step by step."
+description: "Coffee stains are tannin, not grease — so vinegar does not work. Here is the baking soda method for mugs and the oxygen method for carpet, step by step."
 primaryKeyword: "remove coffee stains"
 secondaryKeywords:
   - "remove coffee stains from mug"

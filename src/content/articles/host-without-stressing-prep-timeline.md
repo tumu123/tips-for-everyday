@@ -1,6 +1,6 @@
 ---
 title: "How to Host Without Stressing: A Prep Timeline That Works"
-description: "Hosting stress comes from doing everything on the day. Here is the four-week timeline that moves the work earlier, with what to do each week and what to skip."
+description: "Hosting stress comes from doing everything on the day. Here is the four-week timeline that moves work earlier, with what to do each week and what to skip."
 primaryKeyword: "how to host without stress"
 secondaryKeywords:
   - "holiday hosting timeline"

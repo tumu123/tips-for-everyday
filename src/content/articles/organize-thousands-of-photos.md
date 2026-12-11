@@ -1,6 +1,6 @@
 ---
 title: "How to Deal With 20,000 Phone Photos"
-description: "Past a few thousand files, reviewing one photo at a time stops working. What replaces it is category deletion, event grouping, and one place to keep the keepers."
+description: "Past a few thousand files, reviewing one photo at a time stops working. What replaces it is category deletion, event grouping, and one place for keepers."
 primaryKeyword: "how to organize phone photos"
 secondaryKeywords:
   - "too many photos on phone"

@@ -1,6 +1,6 @@
 ---
 title: "How to Store Nuts, Seeds and Whole Grains Without Them Going Rancid"
-description: "Nuts, seeds and whole grains fail because of the fats inside them, not because of age. Here is which ones go rancid fastest, and the storage setup that buys months instead of weeks."
+description: "Nuts, seeds and grains fail because of the fats inside, not age. Which ones go rancid fastest, and the storage setup that buys months instead of weeks."
 primaryKeyword: "how to store nuts and seeds"
 secondaryKeywords:
   - "do nuts go bad in the pantry"

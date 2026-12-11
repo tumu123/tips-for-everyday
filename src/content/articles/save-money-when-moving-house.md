@@ -1,6 +1,6 @@
 ---
 title: "How to Save Money When Moving House"
-description: "Moving cost is driven by volume, not distance. Here is why decluttering first pays most, plus timing, free supplies, and where truck rental beats full service."
+description: "Moving cost is driven by volume, not distance. Here is why decluttering pays most, plus timing, free supplies, and where truck rental beats full service."
 primaryKeyword: "save money moving house"
 secondaryKeywords:
   - "cheapest way to move house"

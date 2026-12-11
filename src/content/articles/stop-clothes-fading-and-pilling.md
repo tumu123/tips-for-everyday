@@ -1,6 +1,6 @@
 ---
 title: "Why Dark Clothes Fade and Knitwear Pills — Two Different Problems, One Cause"
-description: "Fading is dye leaving the fiber. Pilling is short fibers migrating to the surface. They look unrelated and share the same three enemies: friction, heat, and water."
+description: "Fading is dye leaving the fiber. Pilling is short fibers migrating to the surface. They look unrelated and share three enemies: friction, heat, and water."
 primaryKeyword: "why clothes fade and pill"
 secondaryKeywords:
   - "how to stop clothes from fading"

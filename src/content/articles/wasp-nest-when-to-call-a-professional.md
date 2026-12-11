@@ -1,6 +1,6 @@
 ---
 title: "A Wasp Nest in Autumn: Which Ones to Leave Alone"
-description: "The colony is at its largest and most defensive in September. Here is how to tell the four common species apart, and the three situations where doing it yourself is a bad trade."
+description: "The colony is biggest and most defensive in September. How to tell four species apart, and the three situations where doing it yourself is a bad trade."
 primaryKeyword: "wasp nest removal"
 secondaryKeywords:
   - "yellowjacket nest in wall"

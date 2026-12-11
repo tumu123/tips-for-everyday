@@ -1,6 +1,6 @@
 ---
 title: "How to Label Things So the System Survives"
-description: "Labels are maintenance equipment, not decoration. They should mark the few things whose home is not obvious, using words the whole household already says out loud."
+description: "Labels are maintenance equipment, not decoration. They should mark the few things whose home is unclear, using words the household already says out loud."
 primaryKeyword: "how to label home organization"
 secondaryKeywords:
   - "best label maker for home organization"

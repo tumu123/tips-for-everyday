@@ -1,6 +1,6 @@
 ---
 title: "Earwigs in the House: A Moisture Reading, Not an Infestation"
-description: "The pincers are harmless and the myth about ears is false. What an earwig in the kitchen actually tells you is that something near the foundation is wet — and that is the thing to fix."
+description: "The pincers are harmless and the ear myth is false. An earwig in the kitchen tells you that something near the foundation is wet — and that is the fix."
 primaryKeyword: "earwigs in the house"
 secondaryKeywords:
   - "do earwigs pinch"

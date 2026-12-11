@@ -1,6 +1,6 @@
 ---
 title: "A Chore System That Survives Month Two"
-description: "Chore charts fail because they are lists, not loops. Assigning areas instead of tasks, defining what done means, and one weekly block are what keep it running."
+description: "Chore charts fail because they are lists, not loops. Assigning areas instead of tasks, defining what done means, and one weekly block keep it running."
 primaryKeyword: "chore system for the whole family"
 secondaryKeywords:
   - "chore chart that works"

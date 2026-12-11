@@ -1,6 +1,6 @@
 ---
 title: "Storing Laundry Supplies: The Two Bottles That Should Never Sit Together"
-description: "The laundry room holds more concentrated chemicals than any other room in the house. A compatibility-first layout, plus the label rules that matter in an emergency."
+description: "The laundry room holds more chemicals than any other room in the house. A compatibility-first layout, plus the label rules that matter in an emergency."
 primaryKeyword: "how to store laundry supplies"
 secondaryKeywords:
   - "laundry room chemical safety"

@@ -1,6 +1,6 @@
 ---
 title: "How to File a Home Insurance Claim (and What Adjusters Look For)"
-description: "The first 24 hours decide most of the payout. What to photograph, what never to throw away, how ACV and replacement cost differ, and when to dispute an offer."
+description: "The first 24 hours decide most of the payout. What to photograph, what never to discard, how ACV and replacement cost differ, and when to dispute an offer."
 primaryKeyword: "file home insurance claim"
 secondaryKeywords:
   - "what does an insurance adjuster look for"

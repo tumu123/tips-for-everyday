@@ -1,6 +1,6 @@
 ---
 title: "Repair or Replace an Appliance: A Decision Rule That Works"
-description: "The 50% rule is the right starting point but the wrong ending point. Here is how appliance age, efficiency gains, and failure risk actually change the answer."
+description: "The 50% rule is the right starting point but the wrong ending. Here is how appliance age, efficiency gains, and failure risk actually change the answer."
 primaryKeyword: "repair or replace appliance"
 secondaryKeywords:
   - "appliance repair or replace calculator"

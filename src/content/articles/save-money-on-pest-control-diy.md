@@ -1,6 +1,6 @@
 ---
 title: "How to Handle Common Household Pests Without a Pest Control Contract"
-description: "Most pest problems are entry problems, not bug problems. Here is how to identify which of three categories you have, why spray often makes ants worse, and where exclusion beats insecticide."
+description: "Most pest problems are entry problems, not bug problems. How to tell which of three types you have, why spray makes ants worse, and where exclusion wins."
 primaryKeyword: "DIY pest control"
 secondaryKeywords:
   - "get rid of ants without spraying"

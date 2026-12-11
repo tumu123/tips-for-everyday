@@ -1,6 +1,6 @@
 ---
 title: "How to Organize a Laundry Room (or a Laundry Closet)"
-description: "A laundry room is a work flow, not a storage room. Sorting, washing, drying and folding each need their own station, arranged in order so nothing travels backward."
+description: "A laundry room is a work flow, not a storage room. Sorting, washing, drying and folding each need a station, arranged in order so nothing travels backward."
 primaryKeyword: "how to organize a laundry room"
 secondaryKeywords:
   - "laundry room organization ideas"

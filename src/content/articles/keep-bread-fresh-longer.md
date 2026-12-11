@@ -1,6 +1,6 @@
 ---
 title: "How to Keep Bread Fresh Longer (Freezer Method)"
-description: "Bread going stale is a moisture problem more than an age problem. Here is where to store it, how to revive a stale loaf, and why the fridge is the worst option."
+description: "Bread going stale is a moisture problem, not an age problem. Here is where to store it, how to revive a stale loaf, and why the fridge is the worst option."
 primaryKeyword: "keep bread fresh longer"
 secondaryKeywords:
   - "how to store bread"

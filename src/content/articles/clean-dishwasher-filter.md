@@ -1,6 +1,6 @@
 ---
 title: "How to Clean a Dishwasher So It Actually Cleans Dishes"
-description: "A dishwasher that leaves grit and film is usually cleaning itself badly. Here is how to clear the filter, spray arms, seal and sump, and why the filter is the whole story."
+description: "A dishwasher that leaves grit and film is cleaning itself badly. Here is how to clear the filter, spray arms, seal and sump, and why the filter decides."
 primaryKeyword: "how to clean a dishwasher"
 secondaryKeywords:
   - "dishwasher filter cleaning"

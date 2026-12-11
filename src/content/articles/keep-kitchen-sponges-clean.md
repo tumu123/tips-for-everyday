@@ -1,6 +1,6 @@
 ---
 title: "How to Keep Kitchen Sponges and Dishcloths From Getting Gross"
-description: "A wet sponge is a warm, porous, food-filled incubator. Drying it between uses and replacing it weekly does more than any disinfecting trick, though three methods do work."
+description: "A wet sponge is a warm, porous food-filled incubator. Drying it between uses and replacing it weekly beats any disinfecting trick, though three still work."
 primaryKeyword: "how to clean a kitchen sponge"
 secondaryKeywords:
   - "can you microwave a sponge"

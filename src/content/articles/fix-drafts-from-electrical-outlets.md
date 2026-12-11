@@ -1,6 +1,6 @@
 ---
 title: "How to Stop Cold Air Coming From Electrical Outlets"
-description: "Air leaking from outlets on exterior walls is a real and measurable heat loss. Here is how to seal it safely without creating a fire hazard or blocking the ventilation your home needs."
+description: "Air leaking from outlets on exterior walls is real heat loss. Here is how to seal it safely without a fire hazard or blocking ventilation your home needs."
 primaryKeyword: "cold air from electrical outlets"
 secondaryKeywords:
   - "outlet draft stopper"
@@ -38,7 +38,7 @@ relatedSlugs:
 draft: false
 ---
 
-Cold air coming from an outlet is real, and it is worth fixing — but the fix is not what most people assume, and doing it the wrong way creates an actual hazard.
+Cold air coming from an outlet is real, whatever you call it — a draft, a breeze, or air blowing across your hand from a power outlet. It is worth fixing, but the fix is not what most people assume, and doing it the wrong way creates an actual hazard.
 
 **The outlet is not the source; it is the exit.** The air you feel is outside air that has entered the wall cavity somewhere else — usually at the top or bottom of the wall, at the sill plate, or through penetrations — and is finding its way indoors through the hole the electrical box makes in the drywall.
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Lower Your Internet Bill Without Switching Providers"
-description: "You do not have to switch companies to pay less. Here is what moves an internet bill: owned equipment, honest speed needs, promo-rate expiry, and reaching the right department."
+description: "You do not have to switch to pay less. Here is what moves a bill: owned equipment, honest speed needs, promo expiry, and reaching the right department."
 primaryKeyword: "lower internet bill"
 secondaryKeywords:
   - "reduce internet cost without switching"

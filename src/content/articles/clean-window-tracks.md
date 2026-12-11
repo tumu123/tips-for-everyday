@@ -1,6 +1,6 @@
 ---
 title: "How to Clean Window and Sliding Door Tracks"
-description: "Track dirt is dried mud, not dust, so wiping makes it worse. Here is the dry-first sequence, how to keep weep holes open, and what not to spray on the rail."
+description: "Track dirt is dried mud, not dust, so wiping makes it worse. Here is the dry-first sequence, how to keep weep holes open, and what never to spray on them."
 primaryKeyword: "clean window tracks"
 secondaryKeywords:
   - "how to clean sliding door track"

@@ -1,6 +1,6 @@
 ---
 title: "How to Fix a Squeaky Door Hinge (Three Ways)"
-description: "A squeaky hinge is a five-minute fix, but the wrong lubricant makes it worse. Here is what to use, what to never use, and how to fix a hinge that will not stop."
+description: "A squeaky hinge is a five-minute fix, but the wrong lubricant makes it worse. Here is what to use, what never to use, and how to fix one that won't stop."
 primaryKeyword: "fix squeaky door hinge"
 secondaryKeywords:
   - "how to stop door hinge squeak"

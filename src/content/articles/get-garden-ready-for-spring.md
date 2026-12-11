@@ -1,6 +1,6 @@
 ---
 title: "How to Get Your Garden Ready for Spring"
-description: "Wake up a garden after winter without killing it. Soil prep, bed cleanup, lawn repair, and the planting timing that depends on soil temperature, not the calendar."
+description: "Wake up a garden after winter without killing it. Soil prep, bed cleanup, lawn repair, and planting timing set by soil temperature, not by the calendar."
 primaryKeyword: "get garden ready for spring"
 secondaryKeywords:
   - "spring garden prep"

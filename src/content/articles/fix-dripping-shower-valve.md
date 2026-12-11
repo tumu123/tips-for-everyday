@@ -1,6 +1,6 @@
 ---
 title: "How to Fix a Shower That Drips After You Turn It Off"
-description: "A shower that drips when it is off has a valve problem, not a shower head problem. Here is how to tell which of the three valve types you have and what each one needs."
+description: "A shower that drips when off has a valve problem, not a head problem. Here is how to tell which of the three valve types you have and what each one needs."
 primaryKeyword: "shower drips after turning off"
 secondaryKeywords:
   - "fix dripping shower valve"

@@ -1,6 +1,6 @@
 ---
 title: "Clothes Moths or Pantry Moths? Identify by Where the Damage Is"
-description: "One eats wool and one eats flour, and every treatment for the wrong one fails. Here is how to tell them apart from the damage pattern itself, and how to clear a closet properly."
+description: "One eats wool and one eats flour, so every fix for the wrong one fails. Here is how to tell them apart from the damage pattern, and how to clear a closet."
 primaryKeyword: "clothes moths vs pantry moths"
 secondaryKeywords:
   - "how to get rid of clothes moths"

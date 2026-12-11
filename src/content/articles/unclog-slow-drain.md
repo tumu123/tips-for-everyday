@@ -1,6 +1,6 @@
 ---
 title: "How to Unclog a Slow Drain (and Find Where the Clog Actually Is)"
-description: "Most slow drains are blocked in the trap or the strainer, not the main line. Here is how to locate the clog first, then clear it without damaging your pipes."
+description: "Most slow drains are blocked in the trap or the strainer, not the main line. Here is how to find the clog first, then clear it without damaging your pipes."
 primaryKeyword: "unclog slow drain"
 secondaryKeywords:
   - "how to clear a clogged sink"

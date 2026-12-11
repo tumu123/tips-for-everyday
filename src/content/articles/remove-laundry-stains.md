@@ -1,6 +1,6 @@
 ---
 title: "How to Remove Common Laundry Stains (A Fabric-Safe Chart)"
-description: "Stain removal depends on the stain type and the fabric, not on scrubbing harder. Here is the treatment for 15 common stains and the rules that prevent setting them."
+description: "Stain removal depends on stain type and fabric, not scrubbing harder. Here is the treatment for 15 common stains and the rules that prevent setting them."
 primaryKeyword: "how to remove laundry stains"
 secondaryKeywords:
   - "stain removal chart"

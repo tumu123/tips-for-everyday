@@ -1,6 +1,6 @@
 ---
 title: "How to Fix a Leaky Outdoor Faucet (and Keep It From Freezing)"
-description: "Outdoor taps freeze because water is trapped where it cannot drain. Here is how to fix the drip, tell a standard tap from a frost-free one, and winterise correctly."
+description: "Outdoor taps freeze because water is trapped where it cannot drain. How to fix the drip, tell a standard tap from a frost-free one, and winterise right."
 primaryKeyword: "outdoor faucet leaking"
 secondaryKeywords:
   - "fix leaky hose bib"
